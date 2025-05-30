@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		37C7D3CC2DE9BE6B009C00BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 37C7D3AA2DE9BE69009C00BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 37C7D3B12DE9BE69009C00BF;
+			remoteInfo = HaritaUygulamasi;
+		};
+		37C7D3D62DE9BE6B009C00BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 37C7D3AA2DE9BE69009C00BF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 37C7D3B12DE9BE69009C00BF;
+			remoteInfo = HaritaUygulamasi;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		37C7D3B22DE9BE69009C00BF /* HaritaUygulamasi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HaritaUygulamasi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		37C7D3CB2DE9BE6B009C00BF /* HaritaUygulamasiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HaritaUygulamasiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		37C7D3D52DE9BE6B009C00BF /* HaritaUygulamasiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HaritaUygulamasiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		37C7D3DD2DE9BE6B009C00BF /* Exceptions for "HaritaUygulamasi" folder in "HaritaUygulamasi" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 37C7D3B12DE9BE69009C00BF /* HaritaUygulamasi */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		37C7D3B42DE9BE69009C00BF /* HaritaUygulamasi */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				37C7D3DD2DE9BE6B009C00BF /* Exceptions for "HaritaUygulamasi" folder in "HaritaUygulamasi" target */,
+			);
+			path = HaritaUygulamasi;
+			sourceTree = "<group>";
+		};
+		37C7D3CE2DE9BE6B009C00BF /* HaritaUygulamasiTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HaritaUygulamasiTests;
+			sourceTree = "<group>";
+		};
+		37C7D3D82DE9BE6B009C00BF /* HaritaUygulamasiUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HaritaUygulamasiUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		37C7D3AF2DE9BE69009C00BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3C82DE9BE6B009C00BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3D22DE9BE6B009C00BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		37C7D3A92DE9BE69009C00BF = {
+			isa = PBXGroup;
+			children = (
+				37C7D3B42DE9BE69009C00BF /* HaritaUygulamasi */,
+				37C7D3CE2DE9BE6B009C00BF /* HaritaUygulamasiTests */,
+				37C7D3D82DE9BE6B009C00BF /* HaritaUygulamasiUITests */,
+				37C7D3B32DE9BE69009C00BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		37C7D3B32DE9BE69009C00BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				37C7D3B22DE9BE69009C00BF /* HaritaUygulamasi.app */,
+				37C7D3CB2DE9BE6B009C00BF /* HaritaUygulamasiTests.xctest */,
+				37C7D3D52DE9BE6B009C00BF /* HaritaUygulamasiUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		37C7D3B12DE9BE69009C00BF /* HaritaUygulamasi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37C7D3DE2DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasi" */;
+			buildPhases = (
+				37C7D3AE2DE9BE69009C00BF /* Sources */,
+				37C7D3AF2DE9BE69009C00BF /* Frameworks */,
+				37C7D3B02DE9BE69009C00BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				37C7D3B42DE9BE69009C00BF /* HaritaUygulamasi */,
+			);
+			name = HaritaUygulamasi;
+			packageProductDependencies = (
+			);
+			productName = HaritaUygulamasi;
+			productReference = 37C7D3B22DE9BE69009C00BF /* HaritaUygulamasi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		37C7D3CA2DE9BE6B009C00BF /* HaritaUygulamasiTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37C7D3E32DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasiTests" */;
+			buildPhases = (
+				37C7D3C72DE9BE6B009C00BF /* Sources */,
+				37C7D3C82DE9BE6B009C00BF /* Frameworks */,
+				37C7D3C92DE9BE6B009C00BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				37C7D3CD2DE9BE6B009C00BF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				37C7D3CE2DE9BE6B009C00BF /* HaritaUygulamasiTests */,
+			);
+			name = HaritaUygulamasiTests;
+			packageProductDependencies = (
+			);
+			productName = HaritaUygulamasiTests;
+			productReference = 37C7D3CB2DE9BE6B009C00BF /* HaritaUygulamasiTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		37C7D3D42DE9BE6B009C00BF /* HaritaUygulamasiUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37C7D3E62DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasiUITests" */;
+			buildPhases = (
+				37C7D3D12DE9BE6B009C00BF /* Sources */,
+				37C7D3D22DE9BE6B009C00BF /* Frameworks */,
+				37C7D3D32DE9BE6B009C00BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				37C7D3D72DE9BE6B009C00BF /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				37C7D3D82DE9BE6B009C00BF /* HaritaUygulamasiUITests */,
+			);
+			name = HaritaUygulamasiUITests;
+			packageProductDependencies = (
+			);
+			productName = HaritaUygulamasiUITests;
+			productReference = 37C7D3D52DE9BE6B009C00BF /* HaritaUygulamasiUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		37C7D3AA2DE9BE69009C00BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					37C7D3B12DE9BE69009C00BF = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					37C7D3CA2DE9BE6B009C00BF = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 37C7D3B12DE9BE69009C00BF;
+					};
+					37C7D3D42DE9BE6B009C00BF = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 37C7D3B12DE9BE69009C00BF;
+					};
+				};
+			};
+			buildConfigurationList = 37C7D3AD2DE9BE69009C00BF /* Build configuration list for PBXProject "HaritaUygulamasi" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 37C7D3A92DE9BE69009C00BF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 37C7D3B32DE9BE69009C00BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				37C7D3B12DE9BE69009C00BF /* HaritaUygulamasi */,
+				37C7D3CA2DE9BE6B009C00BF /* HaritaUygulamasiTests */,
+				37C7D3D42DE9BE6B009C00BF /* HaritaUygulamasiUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		37C7D3B02DE9BE69009C00BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3C92DE9BE6B009C00BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3D32DE9BE6B009C00BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37C7D3AE2DE9BE69009C00BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3C72DE9BE6B009C00BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		37C7D3D12DE9BE6B009C00BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		37C7D3CD2DE9BE6B009C00BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 37C7D3B12DE9BE69009C00BF /* HaritaUygulamasi */;
+			targetProxy = 37C7D3CC2DE9BE6B009C00BF /* PBXContainerItemProxy */;
+		};
+		37C7D3D72DE9BE6B009C00BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 37C7D3B12DE9BE69009C00BF /* HaritaUygulamasi */;
+			targetProxy = 37C7D3D62DE9BE6B009C00BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		37C7D3DF2DE9BE6B009C00BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HaritaUygulamasi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		37C7D3E02DE9BE6B009C00BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HaritaUygulamasi/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasi;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		37C7D3E12DE9BE6B009C00BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		37C7D3E22DE9BE6B009C00BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		37C7D3E42DE9BE6B009C00BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HaritaUygulamasi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HaritaUygulamasi";
+			};
+			name = Debug;
+		};
+		37C7D3E52DE9BE6B009C00BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasiTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HaritaUygulamasi.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HaritaUygulamasi";
+			};
+			name = Release;
+		};
+		37C7D3E72DE9BE6B009C00BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HaritaUygulamasi;
+			};
+			name = Debug;
+		};
+		37C7D3E82DE9BE6B009C00BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58UJ9GH2PP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mustafakara.HaritaUygulamasiUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HaritaUygulamasi;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37C7D3AD2DE9BE69009C00BF /* Build configuration list for PBXProject "HaritaUygulamasi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37C7D3E12DE9BE6B009C00BF /* Debug */,
+				37C7D3E22DE9BE6B009C00BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37C7D3DE2DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37C7D3DF2DE9BE6B009C00BF /* Debug */,
+				37C7D3E02DE9BE6B009C00BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37C7D3E32DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasiTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37C7D3E42DE9BE6B009C00BF /* Debug */,
+				37C7D3E52DE9BE6B009C00BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		37C7D3E62DE9BE6B009C00BF /* Build configuration list for PBXNativeTarget "HaritaUygulamasiUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37C7D3E72DE9BE6B009C00BF /* Debug */,
+				37C7D3E82DE9BE6B009C00BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 37C7D3AA2DE9BE69009C00BF /* Project object */;
+}
