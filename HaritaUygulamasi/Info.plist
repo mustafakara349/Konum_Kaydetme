@@ -21,5 +21,7 @@
 			</array>
 		</dict>
 	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Konum bilginize daha iyi hizmet sunabilmek için ulaşıyoruz.</string>
 </dict>
 </plist>

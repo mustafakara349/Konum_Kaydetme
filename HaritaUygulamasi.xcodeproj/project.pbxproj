@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		37C7D3EC2DE9E1AB009C00BF /* ListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37C7D3EB2DE9E1AA009C00BF /* ListViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		37C7D3CC2DE9BE6B009C00BF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		37C7D3B22DE9BE69009C00BF /* HaritaUygulamasi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HaritaUygulamasi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		37C7D3CB2DE9BE6B009C00BF /* HaritaUygulamasiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HaritaUygulamasiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		37C7D3D52DE9BE6B009C00BF /* HaritaUygulamasiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HaritaUygulamasiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		37C7D3EB2DE9E1AA009C00BF /* ListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -88,6 +93,7 @@
 		37C7D3A92DE9BE69009C00BF = {
 			isa = PBXGroup;
 			children = (
+				37C7D3EB2DE9E1AA009C00BF /* ListViewController.swift */,
 				37C7D3B42DE9BE69009C00BF /* HaritaUygulamasi */,
 				37C7D3CE2DE9BE6B009C00BF /* HaritaUygulamasiTests */,
 				37C7D3D82DE9BE6B009C00BF /* HaritaUygulamasiUITests */,
@@ -249,6 +255,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				37C7D3EC2DE9E1AB009C00BF /* ListViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
